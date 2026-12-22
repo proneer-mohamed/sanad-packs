@@ -1,0 +1,127 @@
+{
+ "version": 1,
+ "updated": "2026-12-22T12:46:41Z",
+ "format": "sanad-pack-v1",
+ "packs": [
+  {
+   "id": "tafsir-v1",
+   "name": "التفاسير الخمسة (الميسر، ابن كثير، السعدي، القرطبي، الطبري)",
+   "category": "تفسير",
+   "type": "index",
+   "docs": 19718,
+   "passages": 108641,
+   "size": 36427227,
+   "sha256": "a791aa70841bbda4811dd3f81d3eab2aa21a36742edd840b360de01bf5f0decf",
+   "url": "https://github.com/proneer-mohamed/sanad-packs/releases/download/tafsir-v1/tafsir-v1.zip",
+   "version": 1
+  },
+  {
+   "id": "albani-v1",
+   "name": "فتاوى وأشرطة الشيخ الألباني",
+   "category": "فتاوى",
+   "type": "index",
+   "docs": 25142,
+   "passages": 123348,
+   "size": 48269078,
+   "sha256": "70ab0dfa7011b88e5d50e5f790a51832e05468b348e247142aa9d1fea563c219",
+   "url": "https://github.com/proneer-mohamed/sanad-packs/releases/download/fatawa-v1/albani-v1.zip",
+   "version": 1
+  },
+  {
+   "id": "othaimeen-v1",
+   "name": "فتاوى ودروس الشيخ ابن عثيمين",
+   "category": "فتاوى",
+   "type": "index",
+   "docs": 14822,
+   "passages": 74204,
+   "size": 28809043,
+   "sha256": "584d3f3ddc641dca9a69ab7fe34309a349d31e005880cb8b4037d29943b2c626",
+   "url": "https://github.com/proneer-mohamed/sanad-packs/releases/download/fatawa-v1/othaimeen-v1.zip",
+   "version": 1
+  },
+  {
+   "id": "binbaz-v1",
+   "name": "فتاوى ودروس الشيخ عبد العزيز بن باز",
+   "category": "فتاوى",
+   "type": "index",
+   "docs": 2966,
+   "passages": 45270,
+   "size": 18049774,
+   "sha256": "5ccdaa9344389a670d2048493c841c1bcd58fd1e13f2c5e2e2644c378cc36573",
+   "url": "https://github.com/proneer-mohamed/sanad-packs/releases/download/fatawa-v1/binbaz-v1.zip",
+   "version": 1
+  },
+  {
+   "id": "fawzan-v1",
+   "name": "فتاوى ودروس الشيخ صالح الفوزان",
+   "category": "فتاوى",
+   "type": "index",
+   "docs": 10696,
+   "passages": 18683,
+   "size": 5541887,
+   "sha256": "63b71b2d52e7145c2e0b3bfef21ad032767ff6b3167ae9244f1e826905e4e8d7",
+   "url": "https://github.com/proneer-mohamed/sanad-packs/releases/download/fatawa-v1/fawzan-v1.zip",
+   "version": 1
+  },
+  {
+   "id": "muqbil-v1",
+   "name": "فتاوى الشيخ مقبل بن هادي الوادعي",
+   "category": "فتاوى",
+   "type": "index",
+   "docs": 4360,
+   "passages": 11333,
+   "size": 4317577,
+   "sha256": "2422c054e55e716c39471d1983efd9bf4e41a4a5168f89db0b49e81e803397e8",
+   "url": "https://github.com/proneer-mohamed/sanad-packs/releases/download/fatawa-v1/muqbil-v1.zip",
+   "version": 1
+  },
+  {
+   "id": "hajuri-v1",
+   "name": "فتاوى ودروس الشيخ يحيى الحجوري",
+   "category": "فتاوى",
+   "type": "index",
+   "docs": 10735,
+   "passages": 39464,
+   "size": 12243245,
+   "sha256": "62ace29bac5b6150a3a68fa9d8d0ed7eefd6fba783cdc986e79da3dec883ff13",
+   "url": "https://github.com/proneer-mohamed/sanad-packs/releases/download/fatawa-v1/hajuri-v1.zip",
+   "version": 1
+  },
+  {
+   "id": "rabee-v1",
+   "name": "فتاوى الشيخ ربيع بن هادي المدخلي",
+   "category": "فتاوى",
+   "type": "index",
+   "docs": 883,
+   "passages": 5761,
+   "size": 2568498,
+   "sha256": "9978109415ef5bc307ad2aa71c8f95d00c012713c1cd27461cc034f20b0bae2d",
+   "url": "https://github.com/proneer-mohamed/sanad-packs/releases/download/fatawa-v1/rabee-v1.zip",
+   "version": 1
+  },
+  {
+   "id": "abbaad-v1",
+   "name": "مقالات وفتاوى الشيخ عبد المحسن العباد",
+   "category": "فتاوى",
+   "type": "index",
+   "docs": 73,
+   "passages": 1191,
+   "size": 554627,
+   "sha256": "fdf328b56efbff1cc19678668ff8a9fafc2aaf15d4045e5d2d2aa5db6034e8f1",
+   "url": "https://github.com/proneer-mohamed/sanad-packs/releases/download/fatawa-v1/abbaad-v1.zip",
+   "version": 1
+  },
+  {
+   "id": "qaseer-v1",
+   "name": "مقالات الشيخ عبد القادر القصير",
+   "category": "فتاوى",
+   "type": "index",
+   "docs": 474,
+   "passages": 6214,
+   "size": 2697250,
+   "sha256": "625bc3dc6f89218cd98826acd3a799334495ce27c704193d21f96087035d8400",
+   "url": "https://github.com/proneer-mohamed/sanad-packs/releases/download/fatawa-v1/qaseer-v1.zip",
+   "version": 1
+  }
+ ]
+}
