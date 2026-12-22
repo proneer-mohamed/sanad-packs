@@ -1,25 +1,48 @@
 # sanad-packs — حزم مصادر تطبيق سَنَد
 
-حزم جاهزة للتنزيل يفكّها تطبيق سَنَد. المانيفست (لينك ثابت):
+المانيفست (لينك ثابت): `https://raw.githubusercontent.com/proneer-mohamed/sanad-packs/main/manifest.json`
 
-`https://raw.githubusercontent.com/proneer-mohamed/sanad-packs/main/manifest.json`
+## جدول الحزم (19 حزمة، كلها متحقَّقة بالتنزيل الفعلي ومطابقة sha256)
+
+| الحزمة | الاسم | الفئة | النصوص | الحجم (بايت) | sha256 |
+|---|---|---|---|---|---|
+| `tafsir-v1` | التفاسير الخمسة (الميسر، ابن كثير، السعدي، القرطبي، الطبري) | تفسير | 19,718 | 36,427,227 | `a791aa70841bbda4811dd3f81d3eab2aa21a36742edd840b360de01bf5f0decf` |
+| `albani-v1` | فتاوى وأشرطة الشيخ الألباني | فتاوى | 25,142 | 48,269,078 | `70ab0dfa7011b88e5d50e5f790a51832e05468b348e247142aa9d1fea563c219` |
+| `othaimeen-v1` | فتاوى ودروس الشيخ ابن عثيمين | فتاوى | 14,822 | 28,809,043 | `584d3f3ddc641dca9a69ab7fe34309a349d31e005880cb8b4037d29943b2c626` |
+| `binbaz-v1` | فتاوى ودروس الشيخ عبد العزيز بن باز | فتاوى | 2,966 | 18,049,774 | `5ccdaa9344389a670d2048493c841c1bcd58fd1e13f2c5e2e2644c378cc36573` |
+| `fawzan-v1` | فتاوى ودروس الشيخ صالح الفوزان | فتاوى | 10,696 | 5,541,887 | `63b71b2d52e7145c2e0b3bfef21ad032767ff6b3167ae9244f1e826905e4e8d7` |
+| `muqbil-v1` | فتاوى الشيخ مقبل بن هادي الوادعي | فتاوى | 4,360 | 4,317,577 | `2422c054e55e716c39471d1983efd9bf4e41a4a5168f89db0b49e81e803397e8` |
+| `hajuri-v1` | فتاوى ودروس الشيخ يحيى الحجوري | فتاوى | 10,735 | 12,243,245 | `62ace29bac5b6150a3a68fa9d8d0ed7eefd6fba783cdc986e79da3dec883ff13` |
+| `rabee-v1` | فتاوى الشيخ ربيع بن هادي المدخلي | فتاوى | 883 | 2,568,498 | `9978109415ef5bc307ad2aa71c8f95d00c012713c1cd27461cc034f20b0bae2d` |
+| `abbaad-v1` | مقالات وفتاوى الشيخ عبد المحسن العباد | فتاوى | 73 | 554,627 | `fdf328b56efbff1cc19678668ff8a9fafc2aaf15d4045e5d2d2aa5db6034e8f1` |
+| `qaseer-v1` | مقالات الشيخ عبد القادر القصير | فتاوى | 474 | 2,697,250 | `625bc3dc6f89218cd98826acd3a799334495ce27c704193d21f96087035d8400` |
+| `bukhari-v1` | صحيح البخاري | حديث | 7,272 | 2,746,516 | `a53d1a96e6bfd345722c947b713df40d17c2a7fc6d2975e3c93f7a5712de7204` |
+| `muslim-v1` | صحيح مسلم | حديث | 7,290 | 2,343,482 | `700791eadf914a889da02014daa7950d012e5644f404c6c6fa942e76582392a2` |
+| `abudawud-v1` | سنن أبي داود | حديث | 5,272 | 1,938,916 | `31fa9cfabfad357d298365ed34ffa192daa70c9027bb82421659e5ad8ba775aa` |
+| `tirmidhi-v1` | سنن الترمذي | حديث | 3,922 | 1,847,331 | `cef52bedb90a9259ef50c401c76dd448c1a10728c5cc78c906251cfd67a86e22` |
+| `nasai-v1` | سنن النسائي | حديث | 5,679 | 1,690,714 | `31f5b48111b87b5c5f5111ad69de17cd3c6534299b3719f6ff7c2bb1dc3bf2c5` |
+| `ibnmajah-v1` | سنن ابن ماجه | حديث | 4,338 | 1,375,705 | `8108c4b218870f6b8b2ceaad1b6eca3733286609f2b0014a30015156ac41a8b7` |
+| `hisn-v1` | حصن المسلم (أذكار وأدعية) | أذكار | 134 | 68,234 | `cd909377715bb8951ccfa30e3130d6ddde9af8843b070fad4adf730adbc0bd9c` |
+| `e5-small-int8-v1` | موديل فهم السؤال multilingual-e5-small (int8 ONNX) | ذكاء | 0 | 140,500,622 | `42c2840a3cb5f17f30ec51cc96b12c8b96d83bb2784a56e3d746844213fa685d` |
+| `asbab-v1` | أسباب النزول | علوم القرآن | 298 | 199,586 | `5e44e3aa9377c54c72038a4cdc5697b36b93e6a28638814e8eb761ee1862ab57` |
 
 ## شكل حزمة الفهرس (index)
 zip بدون مجلدات، جواه ٩ ملفات:
 `docs.dat`, `docs.idx`, `pass.dat`, `passlen.dat`, `terms.dat`, `terms.idx`, `post.dat`, `post.idx`, `meta.txt`
 
-- `post.idx`: عدّادات تراكمية للـpostings (مش بايتات) — الكود بيقرا `postOff[ti]` كفهرس بوستنج و`postOff[ti+1]-postOff[ti]` كعدد.
+- `post.idx`: عدّادات تراكمية للـpostings (مش بايتات) — `postOff[ti]` فهرس البوستنج، و`postOff[ti+1]-postOff[ti]` عدده.
 - `post.dat`: كل بوستنج `int32 = (passageId << 6) | tf`.
-- `docs.dat`: لكل نص بايت النوع (1 قرآن، 2 حديث، 3 فتوى، 4 تفسير)، ثم varint لرقم المصدر، ثم ref/url/text كل واحد بطول varint.
+- `docs.dat`: بايت النوع (1 قرآن، 2 حديث، 3 فتوى، 4 تفسير)، ثم varint لرقم المصدر، ثم ref/url/text كل واحد بطول varint.
 - `meta.txt`: `version`, `docs`, `passages`, `avgdl`, `count_q/h/f/t`، وأسطر `src=اسم المصدر<TAB>عدد النصوص`.
 - التطبيق لازم يتحقق من `sha256` المنشور في المانيفست قبل الفك.
 
-## الحزم الحالية
-- تفسير: `tafsir-v1` — الميسر، ابن كثير، السعدي، القرطبي، الطبري (من بيانات quran.com المفتوحة).
-- فتاوى: `albani-v1`, `othaimeen-v1`, `binbaz-v1`, `fawzan-v1`, `muqbil-v1`, `hajuri-v1`, `rabee-v1`, `abbaad-v1`, `qaseer-v1`.
-- حديث: `bukhari-v1`, `muslim-v1`, `abudawud-v1`, `tirmidhi-v1`, `nasai-v1`, `ibnmajah-v1` (hadith-api المفتوح، بالدرجات وروابط sunnah.com).
-- أذكار: `hisn-v1` (حصن المسلم).
-- ذكاء: `e5-small-int8-v1` — multilingual-e5-small int8 ONNX + tokenizer.
+## حزمة الموديل (model)
+`e5-small-int8-v1`: zip فيه `model.onnx` (int8) + tokenizer + config + sentencepiece + meta.txt.
 
-## حقوق
-بيانات التفاسير والحديث من مصادر مفتوحة (quran.com، hadith-api). حزم الفتاوى مبنية من ملفات المكتبات المنشورة علنًا في مستودع رفيق-فايلز بموافقة صاحبها حسب ما أفاد به مالك التطبيق. النصوص منقولة بأمانة عن أصحابها، والتطبيق «نقل لا إفتاء».
+## المصادر والحقوق
+- التفاسير: بيانات مفتوحة من quran.com (spa5k/tafsir_api).
+- الحديث: hadith-api المفتوح (fawazahmed0/hadith-api)، بالدرجات وروابط sunnah.com.
+- أسباب النزول: mostafaahmed97/asbab-al-nuzul-dataset (MIT).
+- حصن المسلم: نسخة حصن المسلم الكاملة.
+- الموديل: intfloat/multilingual-e5-small (int8 ONNX).
+- حزم الفتاوى: مبنية من ملفات المكتبات المنشورة علنًا في مستودع رفيق-فايلز، بموافقة صاحبها حسب ما أفاد به مالك التطبيق. النصوص منقولة بأمانة عن أصحابها، والتطبيق «نقل لا إفتاء».
