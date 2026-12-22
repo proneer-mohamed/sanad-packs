@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-22T12:47:39Z",
+ "updated": "2026-12-22T12:48:24Z",
  "format": "sanad-pack-v1",
  "packs": [
   {
@@ -194,6 +194,31 @@
    "sha256": "8108c4b218870f6b8b2ceaad1b6eca3733286609f2b0014a30015156ac41a8b7",
    "url": "https://github.com/proneer-mohamed/sanad-packs/releases/download/hadith-v1/ibnmajah-v1.zip",
    "version": 1
+  },
+  {
+   "id": "hisn-v1",
+   "name": "حصن المسلم (أذكار وأدعية)",
+   "category": "أذكار",
+   "type": "index",
+   "docs": 134,
+   "passages": 200,
+   "size": 68234,
+   "sha256": "cd909377715bb8951ccfa30e3130d6ddde9af8843b070fad4adf730adbc0bd9c",
+   "url": "https://github.com/proneer-mohamed/sanad-packs/releases/download/extra-v1/hisn-v1.zip",
+   "version": 1
+  },
+  {
+   "id": "e5-small-int8-v1",
+   "name": "موديل فهم السؤال multilingual-e5-small (int8 ONNX)",
+   "category": "ذكاء",
+   "type": "model",
+   "docs": 0,
+   "passages": 0,
+   "size": 140500622,
+   "sha256": "42c2840a3cb5f17f30ec51cc96b12c8b96d83bb2784a56e3d746844213fa685d",
+   "url": "https://github.com/proneer-mohamed/sanad-packs/releases/download/extra-v1/e5-small-int8-v1.zip",
+   "version": 1,
+   "note": "model.onnx + tokenizer.json + config.json + special_tokens_map.json + sentencepiece.bpe.model + meta.txt"
   }
  ]
 }
