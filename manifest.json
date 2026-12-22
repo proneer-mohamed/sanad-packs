@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-22T12:48:24Z",
+ "updated": "2026-12-22T12:49:15Z",
  "format": "sanad-pack-v1",
  "packs": [
   {
@@ -219,6 +219,18 @@
    "url": "https://github.com/proneer-mohamed/sanad-packs/releases/download/extra-v1/e5-small-int8-v1.zip",
    "version": 1,
    "note": "model.onnx + tokenizer.json + config.json + special_tokens_map.json + sentencepiece.bpe.model + meta.txt"
+  },
+  {
+   "id": "asbab-v1",
+   "name": "أسباب النزول",
+   "category": "علوم القرآن",
+   "type": "index",
+   "docs": 298,
+   "passages": 613,
+   "size": 199586,
+   "sha256": "5e44e3aa9377c54c72038a4cdc5697b36b93e6a28638814e8eb761ee1862ab57",
+   "url": "https://github.com/proneer-mohamed/sanad-packs/releases/download/quran-uloom-v1/asbab-v1.zip",
+   "version": 1
   }
  ]
 }
