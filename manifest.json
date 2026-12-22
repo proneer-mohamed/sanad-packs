@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-22T12:46:41Z",
+ "updated": "2026-12-22T12:47:39Z",
  "format": "sanad-pack-v1",
  "packs": [
   {
@@ -121,6 +121,78 @@
    "size": 2697250,
    "sha256": "625bc3dc6f89218cd98826acd3a799334495ce27c704193d21f96087035d8400",
    "url": "https://github.com/proneer-mohamed/sanad-packs/releases/download/fatawa-v1/qaseer-v1.zip",
+   "version": 1
+  },
+  {
+   "id": "bukhari-v1",
+   "name": "صحيح البخاري",
+   "category": "حديث",
+   "type": "index",
+   "docs": 7272,
+   "passages": 11757,
+   "size": 2746516,
+   "sha256": "a53d1a96e6bfd345722c947b713df40d17c2a7fc6d2975e3c93f7a5712de7204",
+   "url": "https://github.com/proneer-mohamed/sanad-packs/releases/download/hadith-v1/bukhari-v1.zip",
+   "version": 1
+  },
+  {
+   "id": "muslim-v1",
+   "name": "صحيح مسلم",
+   "category": "حديث",
+   "type": "index",
+   "docs": 7290,
+   "passages": 10883,
+   "size": 2343482,
+   "sha256": "700791eadf914a889da02014daa7950d012e5644f404c6c6fa942e76582392a2",
+   "url": "https://github.com/proneer-mohamed/sanad-packs/releases/download/hadith-v1/muslim-v1.zip",
+   "version": 1
+  },
+  {
+   "id": "abudawud-v1",
+   "name": "سنن أبي داود",
+   "category": "حديث",
+   "type": "index",
+   "docs": 5272,
+   "passages": 8551,
+   "size": 1938916,
+   "sha256": "31fa9cfabfad357d298365ed34ffa192daa70c9027bb82421659e5ad8ba775aa",
+   "url": "https://github.com/proneer-mohamed/sanad-packs/releases/download/hadith-v1/abudawud-v1.zip",
+   "version": 1
+  },
+  {
+   "id": "tirmidhi-v1",
+   "name": "سنن الترمذي",
+   "category": "حديث",
+   "type": "index",
+   "docs": 3922,
+   "passages": 8540,
+   "size": 1847331,
+   "sha256": "cef52bedb90a9259ef50c401c76dd448c1a10728c5cc78c906251cfd67a86e22",
+   "url": "https://github.com/proneer-mohamed/sanad-packs/releases/download/hadith-v1/tirmidhi-v1.zip",
+   "version": 1
+  },
+  {
+   "id": "nasai-v1",
+   "name": "سنن النسائي",
+   "category": "حديث",
+   "type": "index",
+   "docs": 5679,
+   "passages": 8338,
+   "size": 1690714,
+   "sha256": "31f5b48111b87b5c5f5111ad69de17cd3c6534299b3719f6ff7c2bb1dc3bf2c5",
+   "url": "https://github.com/proneer-mohamed/sanad-packs/releases/download/hadith-v1/nasai-v1.zip",
+   "version": 1
+  },
+  {
+   "id": "ibnmajah-v1",
+   "name": "سنن ابن ماجه",
+   "category": "حديث",
+   "type": "index",
+   "docs": 4338,
+   "passages": 6185,
+   "size": 1375705,
+   "sha256": "8108c4b218870f6b8b2ceaad1b6eca3733286609f2b0014a30015156ac41a8b7",
+   "url": "https://github.com/proneer-mohamed/sanad-packs/releases/download/hadith-v1/ibnmajah-v1.zip",
    "version": 1
   }
  ]
