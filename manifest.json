@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-22T12:49:15Z",
+ "updated": "2026-12-22T13:00:34Z",
  "format": "sanad-pack-v1",
  "packs": [
   {
@@ -231,6 +231,34 @@
    "sha256": "5e44e3aa9377c54c72038a4cdc5697b36b93e6a28638814e8eb761ee1862ab57",
    "url": "https://github.com/proneer-mohamed/sanad-packs/releases/download/quran-uloom-v1/asbab-v1.zip",
    "version": 1
+  },
+  {
+   "id": "sahaba-v1",
+   "name": "تراجم الصحابة",
+   "category": "تراجم",
+   "type": "index",
+   "docs": 7015,
+   "passages": 15656,
+   "size": 4900933,
+   "sha256": "15cbec9a47d7e5aada964aec3c1422921ec767cad523d50806f2d2611c2960d7",
+   "url": "https://github.com/proneer-mohamed/sanad-packs/releases/download/tarajim-mutun-v1/sahaba-v1.zip",
+   "version": 1,
+   "license": "CC BY-NC-SA 4.0",
+   "source": "islamlab/islamic-sciences (OpenITI) — معجم الصحابة للبغوي وابن قانع، معرفة الصحابة لابن منده وأبي نعيم، طبقات الأسماء المفردة للبرديجي، الإنابة لمغلطاي"
+  },
+  {
+   "id": "mutun-v1",
+   "name": "المتون العلمية",
+   "category": "متون",
+   "type": "index",
+   "docs": 614,
+   "passages": 1611,
+   "size": 728620,
+   "sha256": "6cc23d8c8dd286e8d27995c8523316f130ac1a900ed921220998ecc2c3f0440a",
+   "url": "https://github.com/proneer-mohamed/sanad-packs/releases/download/tarajim-mutun-v1/mutun-v1.zip",
+   "version": 1,
+   "license": "CC BY-NC-SA 4.0",
+   "source": "islamlab/islamic-sciences (OpenITI) — 31 متنًا (الآجرومية، الورقات، البيقونية، الطحاوية، ألفية ابن مالك، الرحبية، ملحة الإعراب، سفينة النجا، السنوسية، العشماوية وغيرها)"
   }
  ]
 }
