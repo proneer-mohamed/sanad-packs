@@ -2,7 +2,7 @@
 
 المانيفست (لينك ثابت): `https://raw.githubusercontent.com/proneer-mohamed/sanad-packs/main/manifest.json`
 
-## جدول الحزم (19 حزمة، كلها متحقَّقة بالتنزيل الفعلي ومطابقة sha256)
+## جدول الحزم (21 حزمة، كلها متحقَّقة بالتنزيل الفعلي ومطابقة sha256)
 
 | الحزمة | الاسم | الفئة | النصوص | الحجم (بايت) | sha256 |
 |---|---|---|---|---|---|
@@ -25,12 +25,14 @@
 | `hisn-v1` | حصن المسلم (أذكار وأدعية) | أذكار | 134 | 68,234 | `cd909377715bb8951ccfa30e3130d6ddde9af8843b070fad4adf730adbc0bd9c` |
 | `e5-small-int8-v1` | موديل فهم السؤال multilingual-e5-small (int8 ONNX) | ذكاء | 0 | 140,500,622 | `42c2840a3cb5f17f30ec51cc96b12c8b96d83bb2784a56e3d746844213fa685d` |
 | `asbab-v1` | أسباب النزول | علوم القرآن | 298 | 199,586 | `5e44e3aa9377c54c72038a4cdc5697b36b93e6a28638814e8eb761ee1862ab57` |
+| `sahaba-v1` | تراجم الصحابة | تراجم | 7,015 | 4,900,933 | `15cbec9a47d7e5aada964aec3c1422921ec767cad523d50806f2d2611c2960d7` |
+| `mutun-v1` | المتون العلمية | متون | 614 | 728,620 | `6cc23d8c8dd286e8d27995c8523316f130ac1a900ed921220998ecc2c3f0440a` |
 
 ## شكل حزمة الفهرس (index)
 zip بدون مجلدات، جواه ٩ ملفات:
 `docs.dat`, `docs.idx`, `pass.dat`, `passlen.dat`, `terms.dat`, `terms.idx`, `post.dat`, `post.idx`, `meta.txt`
 
-- `post.idx`: عدّادات تراكمية للـpostings (مش بايتات) — `postOff[ti]` فهرس البوستنج، و`postOff[ti+1]-postOff[ti]` عدده.
+- `post.idx`: عدّادات تراكمية للـpostings (مش بايتات).
 - `post.dat`: كل بوستنج `int32 = (passageId << 6) | tf`.
 - `docs.dat`: بايت النوع (1 قرآن، 2 حديث، 3 فتوى، 4 تفسير)، ثم varint لرقم المصدر، ثم ref/url/text كل واحد بطول varint.
 - `meta.txt`: `version`, `docs`, `passages`, `avgdl`, `count_q/h/f/t`، وأسطر `src=اسم المصدر<TAB>عدد النصوص`.
@@ -39,10 +41,13 @@ zip بدون مجلدات، جواه ٩ ملفات:
 ## حزمة الموديل (model)
 `e5-small-int8-v1`: zip فيه `model.onnx` (int8) + tokenizer + config + sentencepiece + meta.txt.
 
-## المصادر والحقوق
+## المصادر والرخص
 - التفاسير: بيانات مفتوحة من quran.com (spa5k/tafsir_api).
 - الحديث: hadith-api المفتوح (fawazahmed0/hadith-api)، بالدرجات وروابط sunnah.com.
 - أسباب النزول: mostafaahmed97/asbab-al-nuzul-dataset (MIT).
 - حصن المسلم: نسخة حصن المسلم الكاملة.
 - الموديل: intfloat/multilingual-e5-small (int8 ONNX).
-- حزم الفتاوى: مبنية من ملفات المكتبات المنشورة علنًا في مستودع رفيق-فايلز، بموافقة صاحبها حسب ما أفاد به مالك التطبيق. النصوص منقولة بأمانة عن أصحابها، والتطبيق «نقل لا إفتاء».
+- تراجم الصحابة والمتون: islamlab/islamic-sciences (مبني على OpenITI) برخصة **CC BY-NC-SA 4.0** — أي استخدام تجاري ممنوع، ويلزم ذكر المصدر والمشاركة بنفس الرخصة.
+- حزم الفتاوى: مبنية من ملفات المكتبات المنشورة علنًا في مستودع رفيق-فايلز، بموافقة صاحبها حسب ما أفاد به مالك التطبيق.
+
+النصوص منقولة بأمانة عن أصحابها، والتطبيق «نقل لا إفتاء».
