@@ -1,7 +1,25 @@
 {
  "version": 1,
- "updated": "2026-12-22T13:00:34Z",
- "format": "sanad-pack-v1",
+ "updated": "2026-12-23T10:33:20Z",
+ "format": {
+  "name": "sanad-pack",
+  "version": 2,
+  "files": [
+   "docs.dat",
+   "docs.idx",
+   "pass.dat",
+   "passlen.dat",
+   "terms.dat",
+   "terms.idx",
+   "post.dat",
+   "post.idx",
+   "quotes.dat",
+   "quotes.idx",
+   "meta.txt"
+  ],
+  "quote_record": "quotes.dat = UTF-8 records delimited by quotes.idx (int32 offsets, passages+1). Each record = quote + \"\\n\" + ref; empty when the passage has no quote.",
+  "note": "v1 packs have the same 9 files without quotes.dat/quotes.idx."
+ },
  "packs": [
   {
    "id": "tafsir-v1",
@@ -10,10 +28,17 @@
    "type": "index",
    "docs": 19718,
    "passages": 108641,
-   "size": 36427227,
-   "sha256": "a791aa70841bbda4811dd3f81d3eab2aa21a36742edd840b360de01bf5f0decf",
-   "url": "https://github.com/proneer-mohamed/sanad-packs/releases/download/tafsir-v1/tafsir-v1.zip",
-   "version": 1
+   "size": 37535438,
+   "sha256": "50bcaa0408183aab906063a3f39b54fd4b9a6978b149fb1a8903dc00f4ddb61d",
+   "url": "https://github.com/proneer-mohamed/sanad-packs/releases/download/v2/tafsir-v2.zip",
+   "version": 2,
+   "v1": {
+    "size": 36427227,
+    "sha256": "a791aa70841bbda4811dd3f81d3eab2aa21a36742edd840b360de01bf5f0decf",
+    "url": "https://github.com/proneer-mohamed/sanad-packs/releases/download/tafsir-v1/tafsir-v1.zip"
+   },
+   "quotes": 24736,
+   "asset": "tafsir-v2.zip"
   },
   {
    "id": "albani-v1",
@@ -22,10 +47,17 @@
    "type": "index",
    "docs": 25142,
    "passages": 123348,
-   "size": 48269078,
-   "sha256": "70ab0dfa7011b88e5d50e5f790a51832e05468b348e247142aa9d1fea563c219",
-   "url": "https://github.com/proneer-mohamed/sanad-packs/releases/download/fatawa-v1/albani-v1.zip",
-   "version": 1
+   "size": 48282148,
+   "sha256": "062653804d3c60a2ef768f0c5d9bbb6219edd860cf3c145dee04f289bab72831",
+   "url": "https://github.com/proneer-mohamed/sanad-packs/releases/download/v2/albani-v2.zip",
+   "version": 2,
+   "v1": {
+    "size": 48269078,
+    "sha256": "70ab0dfa7011b88e5d50e5f790a51832e05468b348e247142aa9d1fea563c219",
+    "url": "https://github.com/proneer-mohamed/sanad-packs/releases/download/fatawa-v1/albani-v1.zip"
+   },
+   "quotes": 118,
+   "asset": "albani-v2.zip"
   },
   {
    "id": "othaimeen-v1",
@@ -34,10 +66,17 @@
    "type": "index",
    "docs": 14822,
    "passages": 74204,
-   "size": 28809043,
-   "sha256": "584d3f3ddc641dca9a69ab7fe34309a349d31e005880cb8b4037d29943b2c626",
-   "url": "https://github.com/proneer-mohamed/sanad-packs/releases/download/fatawa-v1/othaimeen-v1.zip",
-   "version": 1
+   "size": 29173049,
+   "sha256": "e151cdf2a8827b1938020c3b929a7dab5ce6c7c7c1f2eb53e89c246e8fb1b483",
+   "url": "https://github.com/proneer-mohamed/sanad-packs/releases/download/v2/othaimeen-v2.zip",
+   "version": 2,
+   "v1": {
+    "size": 28809043,
+    "sha256": "584d3f3ddc641dca9a69ab7fe34309a349d31e005880cb8b4037d29943b2c626",
+    "url": "https://github.com/proneer-mohamed/sanad-packs/releases/download/fatawa-v1/othaimeen-v1.zip"
+   },
+   "quotes": 7951,
+   "asset": "othaimeen-v2.zip"
   },
   {
    "id": "binbaz-v1",
@@ -46,10 +85,17 @@
    "type": "index",
    "docs": 2966,
    "passages": 45270,
-   "size": 18049774,
-   "sha256": "5ccdaa9344389a670d2048493c841c1bcd58fd1e13f2c5e2e2644c378cc36573",
-   "url": "https://github.com/proneer-mohamed/sanad-packs/releases/download/fatawa-v1/binbaz-v1.zip",
-   "version": 1
+   "size": 18061922,
+   "sha256": "a654cd956c915da30beac828d119eeea90d0a2da170aa1eb16ad066b278d31a0",
+   "url": "https://github.com/proneer-mohamed/sanad-packs/releases/download/v2/binbaz-v2.zip",
+   "version": 2,
+   "v1": {
+    "size": 18049774,
+    "sha256": "5ccdaa9344389a670d2048493c841c1bcd58fd1e13f2c5e2e2644c378cc36573",
+    "url": "https://github.com/proneer-mohamed/sanad-packs/releases/download/fatawa-v1/binbaz-v1.zip"
+   },
+   "quotes": 99,
+   "asset": "binbaz-v2.zip"
   },
   {
    "id": "fawzan-v1",
@@ -58,10 +104,17 @@
    "type": "index",
    "docs": 10696,
    "passages": 18683,
-   "size": 5541887,
-   "sha256": "63b71b2d52e7145c2e0b3bfef21ad032767ff6b3167ae9244f1e826905e4e8d7",
-   "url": "https://github.com/proneer-mohamed/sanad-packs/releases/download/fatawa-v1/fawzan-v1.zip",
-   "version": 1
+   "size": 5562326,
+   "sha256": "3683dc1a467d842983ed15c60968faaa98acff355a8361d3c2330a5422bdab65",
+   "url": "https://github.com/proneer-mohamed/sanad-packs/releases/download/v2/fawzan-v2.zip",
+   "version": 2,
+   "v1": {
+    "size": 5541887,
+    "sha256": "63b71b2d52e7145c2e0b3bfef21ad032767ff6b3167ae9244f1e826905e4e8d7",
+    "url": "https://github.com/proneer-mohamed/sanad-packs/releases/download/fatawa-v1/fawzan-v1.zip"
+   },
+   "quotes": 270,
+   "asset": "fawzan-v2.zip"
   },
   {
    "id": "muqbil-v1",
@@ -70,10 +123,17 @@
    "type": "index",
    "docs": 4360,
    "passages": 11333,
-   "size": 4317577,
-   "sha256": "2422c054e55e716c39471d1983efd9bf4e41a4a5168f89db0b49e81e803397e8",
-   "url": "https://github.com/proneer-mohamed/sanad-packs/releases/download/fatawa-v1/muqbil-v1.zip",
-   "version": 1
+   "size": 4421004,
+   "sha256": "9af6849ce5ea0713d367b63dc8b11af203720211677104400b684162204eb4f6",
+   "url": "https://github.com/proneer-mohamed/sanad-packs/releases/download/v2/muqbil-v2.zip",
+   "version": 2,
+   "v1": {
+    "size": 4317577,
+    "sha256": "2422c054e55e716c39471d1983efd9bf4e41a4a5168f89db0b49e81e803397e8",
+    "url": "https://github.com/proneer-mohamed/sanad-packs/releases/download/fatawa-v1/muqbil-v1.zip"
+   },
+   "quotes": 2005,
+   "asset": "muqbil-v2.zip"
   },
   {
    "id": "hajuri-v1",
@@ -82,10 +142,17 @@
    "type": "index",
    "docs": 10735,
    "passages": 39464,
-   "size": 12243245,
-   "sha256": "62ace29bac5b6150a3a68fa9d8d0ed7eefd6fba783cdc986e79da3dec883ff13",
-   "url": "https://github.com/proneer-mohamed/sanad-packs/releases/download/fatawa-v1/hajuri-v1.zip",
-   "version": 1
+   "size": 12570414,
+   "sha256": "a59a889c9d9966a1aeee9b83dd486ac56f9059d426382d71189ab43b8e578fed",
+   "url": "https://github.com/proneer-mohamed/sanad-packs/releases/download/v2/hajuri-v2.zip",
+   "version": 2,
+   "v1": {
+    "size": 12243245,
+    "sha256": "62ace29bac5b6150a3a68fa9d8d0ed7eefd6fba783cdc986e79da3dec883ff13",
+    "url": "https://github.com/proneer-mohamed/sanad-packs/releases/download/fatawa-v1/hajuri-v1.zip"
+   },
+   "quotes": 4775,
+   "asset": "hajuri-v2.zip"
   },
   {
    "id": "rabee-v1",
@@ -94,10 +161,17 @@
    "type": "index",
    "docs": 883,
    "passages": 5761,
-   "size": 2568498,
-   "sha256": "9978109415ef5bc307ad2aa71c8f95d00c012713c1cd27461cc034f20b0bae2d",
-   "url": "https://github.com/proneer-mohamed/sanad-packs/releases/download/fatawa-v1/rabee-v1.zip",
-   "version": 1
+   "size": 2584842,
+   "sha256": "3aa792514f1299ddf6c00f08b67edc43c7fdc6edb01f4d96816c9a37bff832eb",
+   "url": "https://github.com/proneer-mohamed/sanad-packs/releases/download/v2/rabee-v2.zip",
+   "version": 2,
+   "v1": {
+    "size": 2568498,
+    "sha256": "9978109415ef5bc307ad2aa71c8f95d00c012713c1cd27461cc034f20b0bae2d",
+    "url": "https://github.com/proneer-mohamed/sanad-packs/releases/download/fatawa-v1/rabee-v1.zip"
+   },
+   "quotes": 240,
+   "asset": "rabee-v2.zip"
   },
   {
    "id": "abbaad-v1",
@@ -106,10 +180,17 @@
    "type": "index",
    "docs": 73,
    "passages": 1191,
-   "size": 554627,
-   "sha256": "fdf328b56efbff1cc19678668ff8a9fafc2aaf15d4045e5d2d2aa5db6034e8f1",
-   "url": "https://github.com/proneer-mohamed/sanad-packs/releases/download/fatawa-v1/abbaad-v1.zip",
-   "version": 1
+   "size": 572087,
+   "sha256": "7ae58ac348ddfda1166a7c241e7753dc63d4713720964a60acd313110588896d",
+   "url": "https://github.com/proneer-mohamed/sanad-packs/releases/download/v2/abbaad-v2.zip",
+   "version": 2,
+   "v1": {
+    "size": 554627,
+    "sha256": "fdf328b56efbff1cc19678668ff8a9fafc2aaf15d4045e5d2d2aa5db6034e8f1",
+    "url": "https://github.com/proneer-mohamed/sanad-packs/releases/download/fatawa-v1/abbaad-v1.zip"
+   },
+   "quotes": 265,
+   "asset": "abbaad-v2.zip"
   },
   {
    "id": "qaseer-v1",
@@ -118,10 +199,17 @@
    "type": "index",
    "docs": 474,
    "passages": 6214,
-   "size": 2697250,
-   "sha256": "625bc3dc6f89218cd98826acd3a799334495ce27c704193d21f96087035d8400",
-   "url": "https://github.com/proneer-mohamed/sanad-packs/releases/download/fatawa-v1/qaseer-v1.zip",
-   "version": 1
+   "size": 2829533,
+   "sha256": "fc1176662fd796e6ae0f42d0bb15e5a5d740630e1aa99dc85db83829895025ad",
+   "url": "https://github.com/proneer-mohamed/sanad-packs/releases/download/v2/qaseer-v2.zip",
+   "version": 2,
+   "v1": {
+    "size": 2697250,
+    "sha256": "625bc3dc6f89218cd98826acd3a799334495ce27c704193d21f96087035d8400",
+    "url": "https://github.com/proneer-mohamed/sanad-packs/releases/download/fatawa-v1/qaseer-v1.zip"
+   },
+   "quotes": 2192,
+   "asset": "qaseer-v2.zip"
   },
   {
    "id": "bukhari-v1",
@@ -130,10 +218,17 @@
    "type": "index",
    "docs": 7272,
    "passages": 11757,
-   "size": 2746516,
-   "sha256": "a53d1a96e6bfd345722c947b713df40d17c2a7fc6d2975e3c93f7a5712de7204",
-   "url": "https://github.com/proneer-mohamed/sanad-packs/releases/download/hadith-v1/bukhari-v1.zip",
-   "version": 1
+   "size": 4168697,
+   "sha256": "1462e84a304abedce7db815038d3c0a1c5f358e89074b58cca75cce606fa470f",
+   "url": "https://github.com/proneer-mohamed/sanad-packs/releases/download/v2/bukhari-v2.zip",
+   "version": 2,
+   "v1": {
+    "size": 2746516,
+    "sha256": "a53d1a96e6bfd345722c947b713df40d17c2a7fc6d2975e3c93f7a5712de7204",
+    "url": "https://github.com/proneer-mohamed/sanad-packs/releases/download/hadith-v1/bukhari-v1.zip"
+   },
+   "quotes": 11757,
+   "asset": "bukhari-v2.zip"
   },
   {
    "id": "muslim-v1",
@@ -142,10 +237,17 @@
    "type": "index",
    "docs": 7290,
    "passages": 10883,
-   "size": 2343482,
-   "sha256": "700791eadf914a889da02014daa7950d012e5644f404c6c6fa942e76582392a2",
-   "url": "https://github.com/proneer-mohamed/sanad-packs/releases/download/hadith-v1/muslim-v1.zip",
-   "version": 1
+   "size": 3636544,
+   "sha256": "5eb10aef81475f99593cba5252718143bc9a553c6e850651ea0f818487c0d551",
+   "url": "https://github.com/proneer-mohamed/sanad-packs/releases/download/v2/muslim-v2.zip",
+   "version": 2,
+   "v1": {
+    "size": 2343482,
+    "sha256": "700791eadf914a889da02014daa7950d012e5644f404c6c6fa942e76582392a2",
+    "url": "https://github.com/proneer-mohamed/sanad-packs/releases/download/hadith-v1/muslim-v1.zip"
+   },
+   "quotes": 10883,
+   "asset": "muslim-v2.zip"
   },
   {
    "id": "abudawud-v1",
@@ -154,10 +256,17 @@
    "type": "index",
    "docs": 5272,
    "passages": 8551,
-   "size": 1938916,
-   "sha256": "31fa9cfabfad357d298365ed34ffa192daa70c9027bb82421659e5ad8ba775aa",
-   "url": "https://github.com/proneer-mohamed/sanad-packs/releases/download/hadith-v1/abudawud-v1.zip",
-   "version": 1
+   "size": 2996541,
+   "sha256": "e9e1c88125ef2e916ca2427a52323840621228ad3b02d1c947003af5175bd4cf",
+   "url": "https://github.com/proneer-mohamed/sanad-packs/releases/download/v2/abudawud-v2.zip",
+   "version": 2,
+   "v1": {
+    "size": 1938916,
+    "sha256": "31fa9cfabfad357d298365ed34ffa192daa70c9027bb82421659e5ad8ba775aa",
+    "url": "https://github.com/proneer-mohamed/sanad-packs/releases/download/hadith-v1/abudawud-v1.zip"
+   },
+   "quotes": 8551,
+   "asset": "abudawud-v2.zip"
   },
   {
    "id": "tirmidhi-v1",
@@ -166,10 +275,17 @@
    "type": "index",
    "docs": 3922,
    "passages": 8540,
-   "size": 1847331,
-   "sha256": "cef52bedb90a9259ef50c401c76dd448c1a10728c5cc78c906251cfd67a86e22",
-   "url": "https://github.com/proneer-mohamed/sanad-packs/releases/download/hadith-v1/tirmidhi-v1.zip",
-   "version": 1
+   "size": 2907832,
+   "sha256": "2ca9923e0e85a70dd8e183ff2290032d40f139bf92e2459dbb17fa2345825bd7",
+   "url": "https://github.com/proneer-mohamed/sanad-packs/releases/download/v2/tirmidhi-v2.zip",
+   "version": 2,
+   "v1": {
+    "size": 1847331,
+    "sha256": "cef52bedb90a9259ef50c401c76dd448c1a10728c5cc78c906251cfd67a86e22",
+    "url": "https://github.com/proneer-mohamed/sanad-packs/releases/download/hadith-v1/tirmidhi-v1.zip"
+   },
+   "quotes": 8540,
+   "asset": "tirmidhi-v2.zip"
   },
   {
    "id": "nasai-v1",
@@ -178,10 +294,17 @@
    "type": "index",
    "docs": 5679,
    "passages": 8338,
-   "size": 1690714,
-   "sha256": "31f5b48111b87b5c5f5111ad69de17cd3c6534299b3719f6ff7c2bb1dc3bf2c5",
-   "url": "https://github.com/proneer-mohamed/sanad-packs/releases/download/hadith-v1/nasai-v1.zip",
-   "version": 1
+   "size": 2593919,
+   "sha256": "c96e1a56af8bdf14a7572c31adfaa9dca248fb7b089ce6b0d18aed32cd1b854f",
+   "url": "https://github.com/proneer-mohamed/sanad-packs/releases/download/v2/nasai-v2.zip",
+   "version": 2,
+   "v1": {
+    "size": 1690714,
+    "sha256": "31f5b48111b87b5c5f5111ad69de17cd3c6534299b3719f6ff7c2bb1dc3bf2c5",
+    "url": "https://github.com/proneer-mohamed/sanad-packs/releases/download/hadith-v1/nasai-v1.zip"
+   },
+   "quotes": 8338,
+   "asset": "nasai-v2.zip"
   },
   {
    "id": "ibnmajah-v1",
@@ -190,10 +313,17 @@
    "type": "index",
    "docs": 4338,
    "passages": 6185,
-   "size": 1375705,
-   "sha256": "8108c4b218870f6b8b2ceaad1b6eca3733286609f2b0014a30015156ac41a8b7",
-   "url": "https://github.com/proneer-mohamed/sanad-packs/releases/download/hadith-v1/ibnmajah-v1.zip",
-   "version": 1
+   "size": 2110398,
+   "sha256": "5407de72ea8772aa4c79819140df9cf59b58361e76b247a4d11bc9c0c25b7f1c",
+   "url": "https://github.com/proneer-mohamed/sanad-packs/releases/download/v2/ibnmajah-v2.zip",
+   "version": 2,
+   "v1": {
+    "size": 1375705,
+    "sha256": "8108c4b218870f6b8b2ceaad1b6eca3733286609f2b0014a30015156ac41a8b7",
+    "url": "https://github.com/proneer-mohamed/sanad-packs/releases/download/hadith-v1/ibnmajah-v1.zip"
+   },
+   "quotes": 6185,
+   "asset": "ibnmajah-v2.zip"
   },
   {
    "id": "hisn-v1",
@@ -202,10 +332,17 @@
    "type": "index",
    "docs": 134,
    "passages": 200,
-   "size": 68234,
-   "sha256": "cd909377715bb8951ccfa30e3130d6ddde9af8843b070fad4adf730adbc0bd9c",
-   "url": "https://github.com/proneer-mohamed/sanad-packs/releases/download/extra-v1/hisn-v1.zip",
-   "version": 1
+   "size": 70545,
+   "sha256": "69503316314afa246d78db9d537ce879147feb8a135bd48da6245b5b73b3f040",
+   "url": "https://github.com/proneer-mohamed/sanad-packs/releases/download/v2/hisn-v2.zip",
+   "version": 2,
+   "v1": {
+    "size": 68234,
+    "sha256": "cd909377715bb8951ccfa30e3130d6ddde9af8843b070fad4adf730adbc0bd9c",
+    "url": "https://github.com/proneer-mohamed/sanad-packs/releases/download/extra-v1/hisn-v1.zip"
+   },
+   "quotes": 9,
+   "asset": "hisn-v2.zip"
   },
   {
    "id": "e5-small-int8-v1",
@@ -227,10 +364,17 @@
    "type": "index",
    "docs": 298,
    "passages": 613,
-   "size": 199586,
-   "sha256": "5e44e3aa9377c54c72038a4cdc5697b36b93e6a28638814e8eb761ee1862ab57",
-   "url": "https://github.com/proneer-mohamed/sanad-packs/releases/download/quran-uloom-v1/asbab-v1.zip",
-   "version": 1
+   "size": 219788,
+   "sha256": "fc41d7991004e718c262dc48bd2570764decbe83716164a715923f6e65c59a4a",
+   "url": "https://github.com/proneer-mohamed/sanad-packs/releases/download/v2/asbab-v2.zip",
+   "version": 2,
+   "v1": {
+    "size": 199586,
+    "sha256": "5e44e3aa9377c54c72038a4cdc5697b36b93e6a28638814e8eb761ee1862ab57",
+    "url": "https://github.com/proneer-mohamed/sanad-packs/releases/download/quran-uloom-v1/asbab-v1.zip"
+   },
+   "quotes": 301,
+   "asset": "asbab-v2.zip"
   },
   {
    "id": "sahaba-v1",
@@ -239,12 +383,19 @@
    "type": "index",
    "docs": 7015,
    "passages": 15656,
-   "size": 4900933,
-   "sha256": "15cbec9a47d7e5aada964aec3c1422921ec767cad523d50806f2d2611c2960d7",
-   "url": "https://github.com/proneer-mohamed/sanad-packs/releases/download/tarajim-mutun-v1/sahaba-v1.zip",
-   "version": 1,
+   "size": 5010448,
+   "sha256": "d55a89a62e5d4ad80f56e513a1506e52135f0b4369349b6ea35e83711b7c7192",
+   "url": "https://github.com/proneer-mohamed/sanad-packs/releases/download/v2/sahaba-v2.zip",
+   "version": 2,
    "license": "CC BY-NC-SA 4.0",
-   "source": "islamlab/islamic-sciences (OpenITI) — معجم الصحابة للبغوي وابن قانع، معرفة الصحابة لابن منده وأبي نعيم، طبقات الأسماء المفردة للبرديجي، الإنابة لمغلطاي"
+   "source": "islamlab/islamic-sciences (OpenITI) — معجم الصحابة للبغوي وابن قانع، معرفة الصحابة لابن منده وأبي نعيم، طبقات الأسماء المفردة للبرديجي، الإنابة لمغلطاي",
+   "v1": {
+    "size": 4900933,
+    "sha256": "15cbec9a47d7e5aada964aec3c1422921ec767cad523d50806f2d2611c2960d7",
+    "url": "https://github.com/proneer-mohamed/sanad-packs/releases/download/tarajim-mutun-v1/sahaba-v1.zip"
+   },
+   "quotes": 93,
+   "asset": "sahaba-v2.zip"
   },
   {
    "id": "mutun-v1",
@@ -253,12 +404,19 @@
    "type": "index",
    "docs": 614,
    "passages": 1611,
-   "size": 728620,
-   "sha256": "6cc23d8c8dd286e8d27995c8523316f130ac1a900ed921220998ecc2c3f0440a",
-   "url": "https://github.com/proneer-mohamed/sanad-packs/releases/download/tarajim-mutun-v1/mutun-v1.zip",
-   "version": 1,
+   "size": 747289,
+   "sha256": "f88fcddbff74ea96beccdb7492f31a38f5b308982843870ebbb82b8a832eda1b",
+   "url": "https://github.com/proneer-mohamed/sanad-packs/releases/download/v2/mutun-v2.zip",
+   "version": 2,
    "license": "CC BY-NC-SA 4.0",
-   "source": "islamlab/islamic-sciences (OpenITI) — 31 متنًا (الآجرومية، الورقات، البيقونية، الطحاوية، ألفية ابن مالك، الرحبية، ملحة الإعراب، سفينة النجا، السنوسية، العشماوية وغيرها)"
+   "source": "islamlab/islamic-sciences (OpenITI) — 31 متنًا (الآجرومية، الورقات، البيقونية، الطحاوية، ألفية ابن مالك، الرحبية، ملحة الإعراب، سفينة النجا، السنوسية، العشماوية وغيرها)",
+   "v1": {
+    "size": 728620,
+    "sha256": "6cc23d8c8dd286e8d27995c8523316f130ac1a900ed921220998ecc2c3f0440a",
+    "url": "https://github.com/proneer-mohamed/sanad-packs/releases/download/tarajim-mutun-v1/mutun-v1.zip"
+   },
+   "quotes": 96,
+   "asset": "mutun-v2.zip"
   }
  ]
 }
